@@ -8,22 +8,20 @@ body {
     background-color: black;
 }
 .drumkit {
-    /* min-height: 100vh;
+    min-height: 100vh;
     display: flex;
+    flex-direction: column;
     justify-content: center;
-    align-items: center; */
+    align-items: center;
 }
-/* .keys-line {
-    display: flex;
-} */
 .keys {
     display: flex;
 }
 .key {
     display: flex;
     flex-direction: column;
-    width: 100px;
-    height: 100px;
+    width: 130px;
+    height: 130px;
     text-align: center;
     background: rgba(100, 0, 200, 0.8);
     color: yellow;
@@ -31,7 +29,7 @@ body {
     border: solid 1px blue;
     margin-top: 10px;
     margin-right: 10px;
-    padding: 6px;
+    padding: 20px;
     transition: all 0.07s;
 }
 .sound {
